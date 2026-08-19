@@ -8,7 +8,7 @@ Level 1, Task 3 — Exploratory Data Analysis (EDA)
 Level 3, Task 2 — Risk Analysis & Fraud Detection
 
 Level 1 – Task 3: Exploratory Data Analysis
-Folder: level-1-task-3-eda/ Dataset: Boston Housing dataset (provided by Codveda)
+Folder: task1_house_prediction/ Dataset: Boston Housing dataset (provided by Codveda)
 Explores the housing dataset to find patterns and relationships between features and house prices (MEDV).
 
 What it covers:
@@ -19,13 +19,13 @@ Simple linear regression (RM → MEDV) to quantify the relationship between aver
 
 Run it:
 bash
-cd level-1-task-3-eda
+cd task1_house_prediction/
 python eda.py
 
 Output: cleaned_house_data.csv
 
 Level 3 – Task 2: Risk Analysis & Fraud Detection
-Folder: level-3-task-2-risk-analysis/ Dataset: Telecom customer churn dataset (provided by Codveda)
+Folder:task2_risk_analysis/ Dataset: Telecom customer churn dataset (provided by Codveda)
 No fraud label exists in this dataset, so customer churn is used as a proxy for account risk — the assumption being that an account leaving is a signal something went wrong (billing, service issues, etc.).
 
 What it covers:
@@ -38,7 +38,7 @@ A recommended-action layer that turns model output into next steps per risk tier
 
 Run it:
 bash
-cd level-3-task-2-risk-analysis
+cd task2_risk_analysis/
 python risk_analysis.py
 
 Output: risk_analysis_output.csv
